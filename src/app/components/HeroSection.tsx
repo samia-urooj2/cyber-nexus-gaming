@@ -1,8 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { FaPlay, FaChevronDown, FaFire, FaBolt, FaRocket } from 'react-icons/fa';
-import { GiCrossedSwords, GiRank3, GiAbstract089 } from 'react-icons/gi';
+import { FaPlay, FaFire, FaBolt, FaRocket } from 'react-icons/fa';
+import { GiCrossedSwords, GiAbstract089 } from 'react-icons/gi';
 
 export default function HeroSection() {
   return (

@@ -1,13 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { 
-  FaGamepad, 
-  FaTrophy, 
-  FaUsers, 
+import {  
   FaBroadcastTower, 
-  FaShieldAlt, 
-  FaRocket,
   FaVrCardboard,
   FaBrain,
   FaNetworkWired

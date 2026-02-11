@@ -5,7 +5,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { 
   FaGamepad, 
   FaUser, 
-  FaShoppingCart, 
   FaSearch, 
   FaBars, 
   FaTimes,

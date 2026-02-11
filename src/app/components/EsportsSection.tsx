@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { FaTrophy, FaCalendarAlt, FaDollarSign, FaUsers, FaFire, FaCrown, FaMedal, FaStar } from 'react-icons/fa';
+import { FaCalendarAlt, FaDollarSign, FaUsers, FaFire, FaCrown, FaMedal, FaStar } from 'react-icons/fa';
 import { GiTrophyCup, GiCrossedSwords, GiRank3 } from 'react-icons/gi';
 import AnimatedCounter from './AnimatedCounter';
 
